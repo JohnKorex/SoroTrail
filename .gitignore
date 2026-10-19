@@ -2,8 +2,8 @@
 /dist/
 *.test
 coverage.out
-.env
 .idea/
-.vscode/
 .claude/settings.local.json
 /sorotrail
+config.bat
+node_modules
